@@ -1,0 +1,29 @@
+﻿roles:
+  - role: any-role
+    aliases: ["any role", "general", "通用", "综合"]
+    keywords_en: ["summary", "analysis", "plan", "draft", "email", "report"]
+    keywords_zh: ["总结", "分析", "计划", "草稿", "邮件", "报告"]
+  - role: sales
+    aliases: ["sales", "销售", "bizdev"]
+    keywords_en: ["pipeline", "prospect", "deal", "account", "objection", "quota"]
+    keywords_zh: ["销售", "线索", "成交", "客户", "异议", "业绩"]
+  - role: customer-success
+    aliases: ["customer success", "csm", "客户成功"]
+    keywords_en: ["renewal", "churn", "onboarding", "adoption", "health score", "qbr"]
+    keywords_zh: ["续约", "流失", "上手", "采用", "健康度", "复盘"]
+  - role: product
+    aliases: ["product", "pm", "产品"]
+    keywords_en: ["prd", "roadmap", "feature", "requirements", "metrics", "user story"]
+    keywords_zh: ["需求文档", "路线图", "功能", "需求", "指标", "用户故事"]
+  - role: engineers
+    aliases: ["engineer", "engineering", "developer", "开发", "工程师"]
+    keywords_en: ["bug", "refactor", "api", "architecture", "debug", "performance"]
+    keywords_zh: ["缺陷", "重构", "接口", "架构", "调试", "性能"]
+  - role: hr
+    aliases: ["hr", "human resources", "人力", "招聘"]
+    keywords_en: ["job description", "interview", "candidate", "performance review", "policy", "onboarding"]
+    keywords_zh: ["岗位描述", "面试", "候选人", "绩效", "制度", "入职"]
+  - role: it
+    aliases: ["it", "infra", "ops", "运维", "信息技术"]
+    keywords_en: ["incident", "ticket", "root cause", "service", "uptime", "access"]
+    keywords_zh: ["故障", "工单", "根因", "服务", "可用性", "权限"]

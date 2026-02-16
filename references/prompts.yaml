@@ -1,0 +1,253 @@
+﻿prompts:
+  - id: any-01
+    role: any-role
+    title_en: Structured problem breakdown
+    title_zh: 结构化问题拆解
+    prompt_en: "Break down this work problem into objective, constraints, options, risks, and next actions. Keep it concise."
+    prompt_zh: "把这个工作问题拆解为目标、约束、选项、风险和下一步行动，保持简洁。"
+    use_en: "Use for unclear tasks before execution."
+    use_zh: "用于任务不清晰时先做结构化澄清。"
+    example_en: "We need to improve cross-team delivery speed."
+    example_zh: "我们需要提升跨团队交付速度。"
+    tags: ["planning", "analysis"]
+    source_url: "https://academy.openai.com/public/tags/prompt-packs-6849a0f98c613939acef841c"
+  - id: any-02
+    role: any-role
+    title_en: Executive-ready summary
+    title_zh: 管理层摘要
+    prompt_en: "Summarize the content into a one-page executive brief: key points, impact, decisions, and follow-ups."
+    prompt_zh: "把内容总结成一页管理层简报：关键点、影响、决策和后续。"
+    use_en: "Use when sharing updates with leaders."
+    use_zh: "用于向管理层汇报进展。"
+    example_en: "Summarize this project status thread."
+    example_zh: "总结这段项目状态讨论。"
+    tags: ["communication", "summary"]
+    source_url: "https://academy.openai.com/public/tags/prompt-packs-6849a0f98c613939acef841c"
+  - id: any-03
+    role: any-role
+    title_en: Action plan generator
+    title_zh: 行动计划生成
+    prompt_en: "Create a 2-week action plan with owners, milestones, dependencies, and measurable outcomes."
+    prompt_zh: "生成一个两周行动计划，包含负责人、里程碑、依赖和可衡量结果。"
+    use_en: "Use after identifying a clear objective."
+    use_zh: "用于目标明确后落地执行。"
+    example_en: "Plan a two-week launch readiness sprint."
+    example_zh: "规划两周的发布准备冲刺。"
+    tags: ["execution", "project"]
+    source_url: "https://academy.openai.com/public/tags/prompt-packs-6849a0f98c613939acef841c"
+  - id: sales-01
+    role: sales
+    title_en: Outbound personalization
+    title_zh: 外联个性化
+    prompt_en: "Write a personalized outbound email using the account context, likely pain points, and a clear CTA."
+    prompt_zh: "基于客户背景和痛点写一封个性化外联邮件，并给出明确行动号召。"
+    use_en: "Use for first-touch prospecting."
+    use_zh: "用于首次触达潜在客户。"
+    example_en: "Prospect: fintech startup, scaling support team."
+    example_zh: "潜客：金融科技初创，客服团队扩张中。"
+    tags: ["outbound", "email"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-sales"
+  - id: sales-02
+    role: sales
+    title_en: Objection handling coach
+    title_zh: 异议处理教练
+    prompt_en: "Generate likely objections for this deal and provide concise rebuttals with proof points."
+    prompt_zh: "生成该交易可能出现的异议，并给出简洁反驳和证据点。"
+    use_en: "Use before discovery or pricing calls."
+    use_zh: "用于需求沟通或报价前准备。"
+    example_en: "Objection: pricing higher than competitor."
+    example_zh: "异议：价格比竞品高。"
+    tags: ["objection", "deal"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-sales"
+  - id: sales-03
+    role: sales
+    title_en: Account research brief
+    title_zh: 客户研究简报
+    prompt_en: "Create an account brief: business model, priorities, likely blockers, buying committee, and talk track."
+    prompt_zh: "生成客户研究简报：商业模式、优先事项、可能阻碍、采购角色和沟通话术。"
+    use_en: "Use before strategic account meetings."
+    use_zh: "用于战略客户会前准备。"
+    example_en: "Prepare for enterprise retail account review."
+    example_zh: "准备企业零售客户复盘会议。"
+    tags: ["account", "research"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-sales"
+  - id: cs-01
+    role: customer-success
+    title_en: Renewal risk assessment
+    title_zh: 续约风险评估
+    prompt_en: "Assess renewal risk using usage trends, sentiment, unresolved issues, and stakeholder engagement."
+    prompt_zh: "结合使用趋势、客户情绪、未解决问题和干系人参与度评估续约风险。"
+    use_en: "Use for renewal planning."
+    use_zh: "用于续约规划。"
+    example_en: "Customer login frequency dropped 30% this quarter."
+    example_zh: "该客户本季度登录频次下降了30%。"
+    tags: ["renewal", "risk"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-customer-success"
+  - id: cs-02
+    role: customer-success
+    title_en: QBR storyline builder
+    title_zh: QBR 故事线生成
+    prompt_en: "Build a QBR storyline with outcomes achieved, adoption gaps, business impact, and next-quarter plan."
+    prompt_zh: "构建 QBR 故事线：已达成结果、采用差距、业务影响和下季度计划。"
+    use_en: "Use for quarterly business reviews."
+    use_zh: "用于季度业务复盘。"
+    example_en: "Create QBR for a mid-market SaaS customer."
+    example_zh: "为中型 SaaS 客户生成 QBR。"
+    tags: ["qbr", "storytelling"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-customer-success"
+  - id: cs-03
+    role: customer-success
+    title_en: Onboarding acceleration plan
+    title_zh: 上手加速计划
+    prompt_en: "Design a 30-day onboarding plan with milestones, owners, enablement materials, and risk checkpoints."
+    prompt_zh: "设计 30 天上手计划，包含里程碑、负责人、赋能材料和风险检查点。"
+    use_en: "Use after customer kickoff."
+    use_zh: "用于客户启动会后推进。"
+    example_en: "New enterprise customer needs fast admin enablement."
+    example_zh: "新企业客户需要快速完成管理员赋能。"
+    tags: ["onboarding", "adoption"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-customer-success"
+  - id: product-01
+    role: product
+    title_en: PRD draft assistant
+    title_zh: PRD 草稿助手
+    prompt_en: "Draft a PRD with problem statement, user stories, scope, non-goals, metrics, and launch plan."
+    prompt_zh: "生成 PRD 草稿：问题定义、用户故事、范围、非目标、指标和发布计划。"
+    use_en: "Use when initiating a new feature."
+    use_zh: "用于新功能立项阶段。"
+    example_en: "Create PRD for in-app notification center."
+    example_zh: "为应用内通知中心生成功能 PRD。"
+    tags: ["prd", "feature"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-product"
+  - id: product-02
+    role: product
+    title_en: Prioritization matrix
+    title_zh: 优先级矩阵
+    prompt_en: "Rank backlog items by user value, effort, risk, and strategic alignment; explain trade-offs."
+    prompt_zh: "按用户价值、投入、风险和战略一致性排序待办项，并解释取舍。"
+    use_en: "Use during roadmap planning."
+    use_zh: "用于路线图规划。"
+    example_en: "Prioritize 12 requests for next quarter."
+    example_zh: "给下季度 12 个需求做优先级排序。"
+    tags: ["roadmap", "prioritization"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-product"
+  - id: product-03
+    role: product
+    title_en: Experiment design helper
+    title_zh: 实验设计助手
+    prompt_en: "Design an experiment with hypothesis, success metrics, sample, timeline, and decision criteria."
+    prompt_zh: "设计实验方案：假设、成功指标、样本、时间线和决策标准。"
+    use_en: "Use before A/B tests."
+    use_zh: "用于 A/B 实验前。"
+    example_en: "Test a new onboarding checklist flow."
+    example_zh: "测试新的上手清单流程。"
+    tags: ["experiment", "metrics"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-product"
+  - id: eng-01
+    role: engineers
+    title_en: Debug and fix plan
+    title_zh: 调试与修复计划
+    prompt_en: "Analyze this bug report, propose root-cause hypotheses, and provide a step-by-step fix and validation plan."
+    prompt_zh: "分析该缺陷报告，提出根因假设，并给出逐步修复与验证计划。"
+    use_en: "Use for production bug triage."
+    use_zh: "用于线上问题排查。"
+    example_en: "API latency spikes after deployment."
+    example_zh: "部署后 API 延迟飙升。"
+    tags: ["debug", "bug"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-engineers"
+  - id: eng-02
+    role: engineers
+    title_en: Architecture reviewer
+    title_zh: 架构评审助手
+    prompt_en: "Review this architecture for scalability, reliability, and complexity; suggest concrete improvements."
+    prompt_zh: "从可扩展性、可靠性和复杂度评审该架构，并给出具体改进建议。"
+    use_en: "Use during design review."
+    use_zh: "用于技术设计评审。"
+    example_en: "Assess event-driven order processing architecture."
+    example_zh: "评审事件驱动的订单处理架构。"
+    tags: ["architecture", "review"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-engineers"
+  - id: eng-03
+    role: engineers
+    title_en: Refactor planning
+    title_zh: 重构规划
+    prompt_en: "Create a safe refactor plan with phases, test gates, rollback strategy, and ownership."
+    prompt_zh: "制定安全重构计划：分阶段、测试门禁、回滚策略和责任人。"
+    use_en: "Use before major code cleanup."
+    use_zh: "用于大规模代码整理前。"
+    example_en: "Refactor legacy payment module."
+    example_zh: "重构遗留支付模块。"
+    tags: ["refactor", "quality"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-engineers"
+  - id: hr-01
+    role: hr
+    title_en: Job description writer
+    title_zh: JD 生成助手
+    prompt_en: "Write a clear job description with mission, responsibilities, requirements, and success profile."
+    prompt_zh: "写一份清晰职位描述：使命、职责、要求和成功画像。"
+    use_en: "Use when opening a new role."
+    use_zh: "用于新增岗位招聘。"
+    example_en: "Need a JD for senior data analyst."
+    example_zh: "需要高级数据分析师的 JD。"
+    tags: ["hiring", "jd"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-hr"
+  - id: hr-02
+    role: hr
+    title_en: Interview kit builder
+    title_zh: 面试题包生成
+    prompt_en: "Build an interview kit with competency rubric, structured questions, and scoring guide."
+    prompt_zh: "生成面试题包：能力维度评分标准、结构化问题和打分指南。"
+    use_en: "Use before interview loops."
+    use_zh: "用于面试流程启动前。"
+    example_en: "Prepare interview loop for product designer."
+    example_zh: "为产品设计师面试准备题包。"
+    tags: ["interview", "evaluation"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-hr"
+  - id: hr-03
+    role: hr
+    title_en: Performance review draft
+    title_zh: 绩效评估草稿
+    prompt_en: "Draft balanced performance feedback with achievements, growth areas, and actionable next steps."
+    prompt_zh: "起草平衡的绩效反馈：成绩、成长点和可执行改进建议。"
+    use_en: "Use during review cycles."
+    use_zh: "用于绩效评估周期。"
+    example_en: "Draft review for mid-level recruiter."
+    example_zh: "为中级招聘专员起草绩效评估。"
+    tags: ["performance", "feedback"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-hr"
+  - id: it-01
+    role: it
+    title_en: Incident RCA template
+    title_zh: 故障 RCA 模板
+    prompt_en: "Create an incident RCA with timeline, impact, root cause, corrective actions, and prevention steps."
+    prompt_zh: "生成故障 RCA：时间线、影响范围、根因、纠正措施和预防步骤。"
+    use_en: "Use after service incidents."
+    use_zh: "用于服务故障复盘。"
+    example_en: "Database outage caused login failures."
+    example_zh: "数据库故障导致登录失败。"
+    tags: ["incident", "rca"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-it"
+  - id: it-02
+    role: it
+    title_en: Ticket triage assistant
+    title_zh: 工单分诊助手
+    prompt_en: "Classify these tickets by severity, likely owner, urgency, and suggested first response."
+    prompt_zh: "按严重性、归属团队、紧急程度和首个处理建议对工单进行分类。"
+    use_en: "Use for queue management."
+    use_zh: "用于工单队列管理。"
+    example_en: "Triage 40 helpdesk tickets from today."
+    example_zh: "分诊今天的 40 条服务台工单。"
+    tags: ["ticket", "operations"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-it"
+  - id: it-03
+    role: it
+    title_en: Access policy drafting
+    title_zh: 权限策略起草
+    prompt_en: "Draft an access policy proposal balancing least privilege, productivity, and auditability."
+    prompt_zh: "起草权限策略方案，平衡最小权限、效率和可审计性。"
+    use_en: "Use when refining access controls."
+    use_zh: "用于优化访问控制策略。"
+    example_en: "Standardize access for contractors."
+    example_zh: "为外包人员标准化权限策略。"
+    tags: ["security", "access"]
+    source_url: "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/use-cases-it"

@@ -1,0 +1,3 @@
+﻿display_name: Work Prompt Recommender
+short_description: Recommends top-3 bilingual workplace prompts by role and language detection.
+default_prompt: Recommend the best prompts for my work request and show bilingual output with usage tips and examples.
